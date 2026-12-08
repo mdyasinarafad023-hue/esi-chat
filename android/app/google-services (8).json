@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "999165837895",
+    "project_id": "esi-chat-4bf1b",
+    "storage_bucket": "esi-chat-4bf1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:999165837895:android:b78f9d85c22158225c2762",
+        "android_client_info": {
+          "package_name": "com.esichat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "999165837895-nnder1nkgrv5ijkns2tcjjq82paaiva0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSkkI4S-UFfal89bXKtINV_KFar2VVWNU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "999165837895-nnder1nkgrv5ijkns2tcjjq82paaiva0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
